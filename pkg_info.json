@@ -1,0 +1,8 @@
+{
+  "filename": "IlluminaHumanMethylationMSAmanifest_0.1.1.tar.gz",
+  "maintainer": "James W. MacDonald <jmacdon@uw.edu>",
+  "package": "IlluminaHumanMethylationMSAmanifest",
+  "source_ver": "src/contrib/IlluminaHumanMethylationMSAmanifest_0.1.1.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/IlluminaHumanMethylationMSAmanifest_0.1.1.tar.gz",
+  "version": "0.1.1"
+}
